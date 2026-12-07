@@ -26,6 +26,7 @@ Additional examples to those included with the Aurora Imaging Library installati
 - **[DAILRemap_AIL11](https://github.com/Zebra-Aurora-Imaging-Library/DAILRemap_AIL11)**
 - **[DAILSyncAsync_AIL11](https://github.com/Zebra-Aurora-Imaging-Library/DAILSyncAsync_AIL11)**
 - **[DmilPullDataPushContextFramework_MXSP5](https://github.com/Zebra-Aurora-Imaging-Library/DmilPullDataPushContextFramework_MXSP5)**
+- **[DotSpacing_AIL12](https://github.com/Zebra-Aurora-Imaging-Library/DotSpacing_AIL12)**
 - **[MblobJupyterNotebook_MXSP5](https://github.com/Zebra-Aurora-Imaging-Library/MblobJupyterNotebook_MXSP5)**
 - **[MdigCrossBar_MXSP6](https://github.com/Zebra-Aurora-Imaging-Library/MdigCrossBar_MXSP6)**
 - **[MdigDoubleBuffering_MXSP6](https://github.com/Zebra-Aurora-Imaging-Library/MdigDoubleBuffering_MXSP6)**
