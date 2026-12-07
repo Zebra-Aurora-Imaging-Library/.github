@@ -26,7 +26,12 @@ Additional examples to those included with the Aurora Imaging Library installati
 - **[DAILRemap_AIL11](https://github.com/Zebra-Aurora-Imaging-Library/DAILRemap_AIL11)**
 - **[DAILSyncAsync_AIL11](https://github.com/Zebra-Aurora-Imaging-Library/DAILSyncAsync_AIL11)**
 - **[DmilPullDataPushContextFramework_MXSP5](https://github.com/Zebra-Aurora-Imaging-Library/DmilPullDataPushContextFramework_MXSP5)**
+- **[DmrContextViewer_AIL12](https://github.com/Zebra-Aurora-Imaging-Library/DmrContextViewer_AIL12)**
+- **[DmrEditFontFile_AIL12](https://github.com/Zebra-Aurora-Imaging-Library/DmrEditFontFile_AIL12)**
+- **[DmrGenFontFile_AIL12](https://github.com/Zebra-Aurora-Imaging-Library/DmrGenFontFile_AIL12)**
+- **[DmrShowFontFile_AIL12](https://github.com/Zebra-Aurora-Imaging-Library/DmrShowFontFile_AIL12)**
 - **[DotSpacing_AIL12](https://github.com/Zebra-Aurora-Imaging-Library/DotSpacing_AIL12)**
+- **[ECICodeReadings_AIL12](https://github.com/Zebra-Aurora-Imaging-Library/ECICodeReadings_AIL12)**
 - **[MblobJupyterNotebook_MXSP5](https://github.com/Zebra-Aurora-Imaging-Library/MblobJupyterNotebook_MXSP5)**
 - **[MdigCrossBar_MXSP6](https://github.com/Zebra-Aurora-Imaging-Library/MdigCrossBar_MXSP6)**
 - **[MdigDoubleBuffering_MXSP6](https://github.com/Zebra-Aurora-Imaging-Library/MdigDoubleBuffering_MXSP6)**
@@ -44,7 +49,9 @@ Additional examples to those included with the Aurora Imaging Library installati
 - **[MulticastSlave_MXSP6](https://github.com/Zebra-Aurora-Imaging-Library/MulticastSlave_MXSP6)**
 - **[NumpyInAIL_AIL11](https://github.com/Zebra-Aurora-Imaging-Library/NumpyInAIL_AIL11)**
 - **[PacketDelay_MXSP6](https://github.com/Zebra-Aurora-Imaging-Library/PacketDelay_MXSP6)**
+- **[SemiOcr_AIL12](https://github.com/Zebra-Aurora-Imaging-Library/SemiOcr_AIL12)**
 - **[Simple3dStitching_MXSP4](https://github.com/Zebra-Aurora-Imaging-Library/Simple3dStitching_MXSP4)**
+- **[UtilMatchColormap_AIL12](https://github.com/Zebra-Aurora-Imaging-Library/UtilMatchColormap_AIL12)**
 
 ## **Utilities**
 Additional utilities to those included with the Aurora Imaging Library installation, organized by minimum required update. Some of these examples may be included in a future update to Aurora Imaging Library.
