@@ -66,7 +66,7 @@ Repository for CaptureWorks Plugins
 
 ## **Documentation for AI**
 Documentation you can use with AI tools such as GitHub CoPilot and Gemini. Official documentation is available from the product support page (https://zebra.com/ail-info). 
-- **[Getting Started: Aurora Imaging Library 12 Documentation for AI](https://zebra-aurora-imaging-library.github.io/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/GettingStartedWithDocumentationForAI.html)**
+- **[Aurora Imaging Library 12 Documentation](https://zebra-aurora-imaging-library.github.io/DOC_PUBLIC_AIL12_MD_HELP_SOURCE/)**
 - **[DOC_PUBLIC_AIL12_MD](https://github.com/Zebra-Aurora-Imaging-Library/DOC_PUBLIC_AIL12_MD)**
 - **[DOC_PUBLIC_AIL12_PDF](https://github.com/Zebra-Aurora-Imaging-Library/DOC_PUBLIC_AIL12_PDF)**
 - **[Getting Started: Aurora Imaging Library 11 Documentation for AI](https://zebra-aurora-imaging-library.github.io/DOC_PUBLIC_AIL11_MD_HELP_SOURCE/GettingStartedWithDocumentationForAI.html)**
